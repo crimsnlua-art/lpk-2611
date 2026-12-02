@@ -1,43 +1,44 @@
 {
-  "patcher": {
-    "versionCode": 3,
-    "versionName": "1.0.2",
-    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/patcher-3/FFBE-JPKO-Patcher-1.0.2.apk",
-    "size": 6633961,
-    "sha256": "c60e0b22d0318c32a3e431869d266aef1555978f311c4456ca3cb94fe69dcddd"
-  },
-  "original": {
-    "package": "com.square_enix.ffbejpn",
-    "versionCode": 26112907,
-    "size": 1739235183,
-    "sha256": "bc5e0ee5f987131b0194e7802c72da0d16191cd83a7a7992573733db6b1b4aaf"
-  },
-  "apk": {
-    "apkRevision": 74,
-    "versionCode": 26111584,
-    "versionName": "11.0.0-ko74",
-    "outSize": 2212057128,
-    "outSha256": "dc168f4c7c64e73fedb58fa5b333249c881ec0f508748c67f7d874de9414c2a6",
-    "certSha256": "2e543529afd80801d6d30cf4b1c8b39aa705c90f033a7522b441d86db66138a4",
-    "minPatcher": 2,
-    "patches": [
-      {
-        "from": "orig",
-        "srcSha256": "bc5e0ee5f987131b0194e7802c72da0d16191cd83a7a7992573733db6b1b4aaf",
-        "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-74/orig26112907_to_R74.jprecipe",
-        "size": 700651592,
-        "sha256": "0dc74b73c95071619b7d78b8385f815292b75906f248e4fac67f2ba2353dbd3d"
-      },
-      {
-        "from": "73",
-        "srcSha256": "4e733c029689dd5fec7d2c9930562716fc8a999da881f93d6c9832fd5394345d",
-        "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-74/R73_to_R74.jprecipe",
-        "size": 372114,
-        "sha256": "2ecc43132c1e13dd22af9ee08ffaf1c09e4c1906239a4f31c1a460e6fbb5cb08"
-      }
-    ]
-  },
-  "notesKo": [
-    "R74: 소환·차원의 틈새의 필터를 누르면 오류가 나던 문제를 고쳤습니다."
+ "patcher": {
+  "versionCode": 3,
+  "versionName": "1.0.2",
+  "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/patcher-3/FFBE-JPKO-Patcher-1.0.2.apk",
+  "size": 6633961,
+  "sha256": "c60e0b22d0318c32a3e431869d266aef1555978f311c4456ca3cb94fe69dcddd"
+ },
+ "original": {
+  "package": "com.square_enix.ffbejpn",
+  "versionCode": 26120114,
+  "size": 1759036596,
+  "sha256": "4c85e78b4ef77aa9620e8f43059f051209eb2fe2967b9ee45bdbc326fe2f3792"
+ },
+ "apk": {
+  "apkRevision": 75,
+  "versionCode": 26111585,
+  "versionName": "11.0.0-ko75",
+  "outSize": 2231829869,
+  "outSha256": "175e1048e90617b22a87dc73d92dbf6c7893ed3f415d57a2ec583781497b6b15",
+  "certSha256": "2e543529afd80801d6d30cf4b1c8b39aa705c90f033a7522b441d86db66138a4",
+  "minPatcher": 2,
+  "patches": [
+   {
+    "from": "orig",
+    "srcSha256": "4c85e78b4ef77aa9620e8f43059f051209eb2fe2967b9ee45bdbc326fe2f3792",
+    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-75/orig26120114_to_R75.jprecipe",
+    "size": 701491452,
+    "sha256": "7a4f13b4c2787342a272171bd777b3fc80f05e05ad550ecc056c9a3191523480"
+   },
+   {
+    "from": "74",
+    "srcSha256": "dc168f4c7c64e73fedb58fa5b333249c881ec0f508748c67f7d874de9414c2a6",
+    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-75/R74_to_R75.jprecipe",
+    "size": 114846648,
+    "sha256": "58598440fc208c301997f213107bd91cd47fe5eb620773c51e31b3e95d179c25"
+   }
   ]
+ },
+ "notesKo": [
+  "FFBE-JP V1.4.0(원본 26120114) 호환. 7영웅 습격·심연 원정·풍요의 땅·다크 비전 55/56 등 새 이벤트와 모그리 왕 잃어버린 지도, 세이브 정리(여러 계정 한꺼번에 삭제)를 반영했습니다.",
+  "새 소환 이름 카드·차원의 틈 배너를 한글로 그리고, 바뀐 아이템·어빌리티 설명과 새 화면(백업·도움말 페이지)을 한글로 옮겼습니다. 기존 한글판에는 덮어 설치할 수 있습니다."
+ ]
 }
