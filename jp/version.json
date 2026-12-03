@@ -13,32 +13,32 @@
   "sha256": "9409dfc6b7012135ec8d4fc3f69f7fedf5bc2ed4c2c7af106fe2fa35b21b3021"
  },
  "apk": {
-  "apkRevision": 78,
-  "versionCode": 26111588,
-  "versionName": "11.0.0-ko78",
-  "outSize": 2286198430,
-  "outSha256": "4ccdbd1ab53033281673acd4a4c063fdff394a5abc0cdb5524c0c5927cb8d58a",
+  "apkRevision": 79,
+  "versionCode": 26111589,
+  "versionName": "11.0.0-ko79",
+  "outSize": 2286747294,
+  "outSha256": "b01e182b356add837280f82be59e4d0541a258e4d5996b177fbdc92d6ae6e8dc",
   "certSha256": "2e543529afd80801d6d30cf4b1c8b39aa705c90f033a7522b441d86db66138a4",
   "minPatcher": 2,
   "patches": [
    {
     "from": "orig",
     "srcSha256": "9409dfc6b7012135ec8d4fc3f69f7fedf5bc2ed4c2c7af106fe2fa35b21b3021",
-    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-78/orig26120221_to_R78.jprecipe",
-    "size": 722563711,
-    "sha256": "9610f686387907399daca142345212075f9c0bbf1edc507ace68e04c9c9fc7b0"
+    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-79/orig26120221_to_R79.jprecipe",
+    "size": 724273728,
+    "sha256": "0c723c0dfcfb672195868c2fe744ac1cf0c0c66c7e96e7f1817d6f9aab16f18b"
    },
    {
-    "from": "76",
-    "srcSha256": "8208fa239c3cdfce1b9c13fdc91f5f1dc6cf51b0fde6dd42e5ca35f8edd83b63",
-    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-78/R76_to_R78.jprecipe",
-    "size": 13973920,
-    "sha256": "42500224018dac3161f0e403b0dca15f42523a3228244508f13113e084cb8b13"
+    "from": "78",
+    "srcSha256": "4ccdbd1ab53033281673acd4a4c063fdff394a5abc0cdb5524c0c5927cb8d58a",
+    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-79/R78_to_R79.jprecipe",
+    "size": 2242259,
+    "sha256": "c06ae48c6685478ae688b9110cd74f2e5a251f4a3ed6ce963fe3414184a8f4c0"
    }
   ]
  },
  "notesKo": [
-  "차원의 틈새 '스페셜' 탭을 누르면 게임이 꺼지던 문제를 고쳤습니다(원본 1.5.0 이 일부 콜라보 배너를 내려받기 전용 묶음에만 넣은 탓).",
-  "소환 배너 473장(FF IX·FFVII 리버스 등 픽업 소환)에 한글 제목 띠를 붙이고, 차원의 틈새 위 단추를 '봉인의 방'·'이계'로 바꿨습니다. 기존 한글판에는 덮어 설치할 수 있습니다."
+  "원본 V1.5.4(게임 안 업데이트)를 반영했습니다. 친구 레벨 항상 최대, 히스토리컬 모드 시즌 선택이 추가 킷에도 적용, 아레나 파티 장비 유지, 도름드리 마을 나가기 강제 종료 수정, 스토리·보물상자 수정 등이 들어 있습니다.",
+  "공지사항 > Latest Info 에 업데이트 소식이 한글로 나오고, 출석 보상 모그리 말풍선 글을 짧게 맞췄습니다. 한글판은 원본 업데이트를 따로 받지 않으며, 기존 한글판에는 덮어 설치할 수 있습니다."
  ]
 }
