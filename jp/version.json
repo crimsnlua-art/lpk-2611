@@ -13,32 +13,32 @@
   "sha256": "9409dfc6b7012135ec8d4fc3f69f7fedf5bc2ed4c2c7af106fe2fa35b21b3021"
  },
  "apk": {
-  "apkRevision": 79,
-  "versionCode": 26111589,
-  "versionName": "11.0.0-ko79",
-  "outSize": 2286747294,
-  "outSha256": "b01e182b356add837280f82be59e4d0541a258e4d5996b177fbdc92d6ae6e8dc",
+  "apkRevision": 80,
+  "versionCode": 26111590,
+  "versionName": "11.0.0-ko80",
+  "outSize": 2286755486,
+  "outSha256": "9ba3158f452e13e29f69fe99b77a939b04581e5d543a4e0a87382176f3c9f79c",
   "certSha256": "2e543529afd80801d6d30cf4b1c8b39aa705c90f033a7522b441d86db66138a4",
   "minPatcher": 2,
   "patches": [
    {
     "from": "orig",
     "srcSha256": "9409dfc6b7012135ec8d4fc3f69f7fedf5bc2ed4c2c7af106fe2fa35b21b3021",
-    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-79/orig26120221_to_R79.jprecipe",
-    "size": 724273728,
-    "sha256": "0c723c0dfcfb672195868c2fe744ac1cf0c0c66c7e96e7f1817d6f9aab16f18b"
+    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-80/orig26120221_to_R80.jprecipe",
+    "size": 724274773,
+    "sha256": "7ba69a863ce66c31d672666b272b6da292feb0a460b5edc342bd3903eef08df8"
    },
    {
-    "from": "78",
-    "srcSha256": "4ccdbd1ab53033281673acd4a4c063fdff394a5abc0cdb5524c0c5927cb8d58a",
-    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-79/R78_to_R79.jprecipe",
-    "size": 2242259,
-    "sha256": "c06ae48c6685478ae688b9110cd74f2e5a251f4a3ed6ce963fe3414184a8f4c0"
+    "from": "79",
+    "srcSha256": "b01e182b356add837280f82be59e4d0541a258e4d5996b177fbdc92d6ae6e8dc",
+    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-80/R79_to_R80.jprecipe",
+    "size": 1098113,
+    "sha256": "c6a6134d071406e3dd490becd70e1d71594ceb0ea0493867d8efe78385026efa"
    }
   ]
  },
  "notesKo": [
-  "원본 V1.5.4(게임 안 업데이트)를 반영했습니다. 친구 레벨 항상 최대, 히스토리컬 모드 시즌 선택이 추가 킷에도 적용, 아레나 파티 장비 유지, 도름드리 마을 나가기 강제 종료 수정, 스토리·보물상자 수정 등이 들어 있습니다.",
-  "공지사항 > Latest Info 에 업데이트 소식이 한글로 나오고, 출석 보상 모그리 말풍선 글을 짧게 맞췄습니다. 한글판은 원본 업데이트를 따로 받지 않으며, 기존 한글판에는 덮어 설치할 수 있습니다."
+  "누적·연속 출석 보너스 모그리 말풍선이 영어로 나오던 것을 한글로 고쳤습니다.",
+  "같은 원인으로 영어로 돌아가 있던 도전 과제·미션·유닛 이름 일부도 한글로 돌렸습니다. 처음 실행할 때 표를 다시 받습니다(약 60MB). 기존 한글판에 덮어 설치할 수 있습니다."
  ]
 }
