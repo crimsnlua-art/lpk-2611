@@ -13,32 +13,32 @@
   "sha256": "9409dfc6b7012135ec8d4fc3f69f7fedf5bc2ed4c2c7af106fe2fa35b21b3021"
  },
  "apk": {
-  "apkRevision": 80,
-  "versionCode": 26111590,
-  "versionName": "11.0.0-ko80",
-  "outSize": 2286755486,
-  "outSha256": "9ba3158f452e13e29f69fe99b77a939b04581e5d543a4e0a87382176f3c9f79c",
+  "apkRevision": 81,
+  "versionCode": 26111591,
+  "versionName": "11.0.0-ko81",
+  "outSize": 2287107742,
+  "outSha256": "6c3312d032a24592dc74a4553ef7a5a361a24c0bd811c4cbdf96a8a3b5daf056",
   "certSha256": "2e543529afd80801d6d30cf4b1c8b39aa705c90f033a7522b441d86db66138a4",
   "minPatcher": 2,
   "patches": [
    {
     "from": "orig",
     "srcSha256": "9409dfc6b7012135ec8d4fc3f69f7fedf5bc2ed4c2c7af106fe2fa35b21b3021",
-    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-80/orig26120221_to_R80.jprecipe",
-    "size": 724274773,
-    "sha256": "7ba69a863ce66c31d672666b272b6da292feb0a460b5edc342bd3903eef08df8"
+    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-81/orig26120221_to_R81.jprecipe",
+    "size": 724792939,
+    "sha256": "c5d36f522ebaaf6f8fcd42e1f51d7ca3c99b77a53e7398e6e83d926ba6f3095f"
    },
    {
-    "from": "79",
-    "srcSha256": "b01e182b356add837280f82be59e4d0541a258e4d5996b177fbdc92d6ae6e8dc",
-    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-80/R79_to_R80.jprecipe",
-    "size": 1098113,
-    "sha256": "c6a6134d071406e3dd490becd70e1d71594ceb0ea0493867d8efe78385026efa"
+    "from": "80",
+    "srcSha256": "9ba3158f452e13e29f69fe99b77a939b04581e5d543a4e0a87382176f3c9f79c",
+    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-81/R80_to_R81.jprecipe",
+    "size": 6070867,
+    "sha256": "4c9435ff2c9924c6dd43af5bfbf63ab38e8c3c1f4eea64fc385f5665279553ed"
    }
   ]
  },
  "notesKo": [
-  "누적·연속 출석 보너스 모그리 말풍선이 영어로 나오던 것을 한글로 고쳤습니다.",
-  "같은 원인으로 영어로 돌아가 있던 도전 과제·미션·유닛 이름 일부도 한글로 돌렸습니다. 처음 실행할 때 표를 다시 받습니다(약 60MB). 기존 한글판에 덮어 설치할 수 있습니다."
+  "원본 V1.5.6(게임 안 업데이트)을 반영했습니다. 시즌 3 에 청마도사 피나 합류, 달나키야 동굴·썩어가는 신전의 몬스터 표시 수정, 차원의 틈새 배너 35장의 바둑판 무늬 수정, 킹덤 하츠 콜라보 제2탄 픽업 소환 추가 등이 들어 있습니다.",
+  "새로 들어온 장비·어빌리티 이름과 설명, 업데이트 소식을 한글로 옮겼습니다. 기존 한글판에 덮어 설치할 수 있습니다."
  ]
 }
