@@ -13,32 +13,32 @@
   "sha256": "9409dfc6b7012135ec8d4fc3f69f7fedf5bc2ed4c2c7af106fe2fa35b21b3021"
  },
  "apk": {
-  "apkRevision": 81,
-  "versionCode": 26111591,
-  "versionName": "11.0.0-ko81",
-  "outSize": 2287107742,
-  "outSha256": "6c3312d032a24592dc74a4553ef7a5a361a24c0bd811c4cbdf96a8a3b5daf056",
+  "apkRevision": 82,
+  "versionCode": 26111592,
+  "versionName": "11.0.0-ko82",
+  "outSize": 2386476702,
+  "outSha256": "492ba91fae02a5df04d06616e9ab65d10c8116269fff23b56ec8c06c4b1de212",
   "certSha256": "2e543529afd80801d6d30cf4b1c8b39aa705c90f033a7522b441d86db66138a4",
   "minPatcher": 2,
   "patches": [
    {
     "from": "orig",
     "srcSha256": "9409dfc6b7012135ec8d4fc3f69f7fedf5bc2ed4c2c7af106fe2fa35b21b3021",
-    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-81/orig26120221_to_R81.jprecipe",
-    "size": 724792939,
-    "sha256": "c5d36f522ebaaf6f8fcd42e1f51d7ca3c99b77a53e7398e6e83d926ba6f3095f"
+    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-82/orig26120221_to_R82.jprecipe",
+    "size": 903224877,
+    "sha256": "e2907de4017e6ba28553503bbe21319c80124e7e201add642b7c2dd855b20473"
    },
    {
-    "from": "80",
-    "srcSha256": "9ba3158f452e13e29f69fe99b77a939b04581e5d543a4e0a87382176f3c9f79c",
-    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-81/R80_to_R81.jprecipe",
-    "size": 6070867,
-    "sha256": "4c9435ff2c9924c6dd43af5bfbf63ab38e8c3c1f4eea64fc385f5665279553ed"
+    "from": "81",
+    "srcSha256": "6c3312d032a24592dc74a4553ef7a5a361a24c0bd811c4cbdf96a8a3b5daf056",
+    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-82/R81_to_R82.jprecipe",
+    "size": 287953695,
+    "sha256": "9b04a6a337f2ae80c2eec4d746345d80375a1b044ec96486eb51f4b5d94218a8"
    }
   ]
  },
  "notesKo": [
-  "원본 V1.5.6(게임 안 업데이트)을 반영했습니다. 시즌 3 에 청마도사 피나 합류, 달나키야 동굴·썩어가는 신전의 몬스터 표시 수정, 차원의 틈새 배너 35장의 바둑판 무늬 수정, 킹덤 하츠 콜라보 제2탄 픽업 소환 추가 등이 들어 있습니다.",
-  "새로 들어온 장비·어빌리티 이름과 설명, 업데이트 소식을 한글로 옮겼습니다. 기존 한글판에 덮어 설치할 수 있습니다."
+  "유닛 설명과 소환 대사를 게임 칸에 맞췄습니다(잘림·글자 크기 들쭉날쭉·글자 단위 줄바꿈 수정). 멜리아 등 GL 유닛 44명의 브레이브 시프트 변신 과정이 나오도록 했습니다.",
+  "차원의 틈새 배너 약 1,100장을 한글로 다시 그린 그림으로 바꿨습니다. 게임 시작이 빨라졌습니다(서버 준비 약 21초 → 6초, 로그인 처리 약 12초 → 7초). 'SeeD 정예 스퀄'을 'SeeD의 정예 스퀄'로, 동작 화면의 '놀기' 단추를 '재생'으로 고쳤습니다. 기존 한글판에 덮어 설치할 수 있고, 처음 실행 뒤 게임을 한 번 완전히 껐다 켜 주세요."
  ]
 }
