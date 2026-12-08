@@ -34,6 +34,13 @@
     "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-85/R84_to_R85.jprecipe",
     "size": 60845,
     "sha256": "f9e0ff2eb01f23170e904f745e709df05ffccffd25aac0a9ebdee266406263a0"
+   },
+   {
+    "from": "83",
+    "srcSha256": "c9dbfcf258ae70990d37d09733a1da2ce04eae370545ba81d501e7c170b3811b",
+    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-85/R83_to_R85.jprecipe",
+    "size": 76291015,
+    "sha256": "3cab42ea69fce92e1adbefb72ed4d4ed58b3ee253ba04159c23d5d61889c40e8"
    }
   ]
  },
