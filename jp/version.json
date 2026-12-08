@@ -13,32 +13,32 @@
   "sha256": "9409dfc6b7012135ec8d4fc3f69f7fedf5bc2ed4c2c7af106fe2fa35b21b3021"
  },
  "apk": {
-  "apkRevision": 84,
-  "versionCode": 26111594,
-  "versionName": "11.0.0-ko84",
+  "apkRevision": 85,
+  "versionCode": 26111595,
+  "versionName": "11.0.0-ko85",
   "outSize": 2390011550,
-  "outSha256": "04aeaf33abe1b0ba226243938f699c0b7e0e6ce0bac4b0ad68a93bfdb3636765",
+  "outSha256": "039fcf20f0fd0412ba6efc8028ee73f4e3e41dfca0a93fc21c3aab5294b57c0e",
   "certSha256": "2e543529afd80801d6d30cf4b1c8b39aa705c90f033a7522b441d86db66138a4",
   "minPatcher": 2,
   "patches": [
    {
     "from": "orig",
     "srcSha256": "9409dfc6b7012135ec8d4fc3f69f7fedf5bc2ed4c2c7af106fe2fa35b21b3021",
-    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-84/orig26120221_to_R84.jprecipe",
-    "size": 959740298,
-    "sha256": "0aeb6dbebca10cbb090375d38aa4db58e9ef8fe42314b6ce114eb60d7380c895"
+    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-85/orig26120221_to_R85.jprecipe",
+    "size": 959739182,
+    "sha256": "e9a03be8070854b7e0c49220a9b4ce633352e4f7e4457f4b25cf6f86c5961355"
    },
    {
-    "from": "83",
-    "srcSha256": "c9dbfcf258ae70990d37d09733a1da2ce04eae370545ba81d501e7c170b3811b",
-    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-84/R83_to_R84.jprecipe",
-    "size": 76290557,
-    "sha256": "51fe64ebb944b9a8dcf5d2afea61d5c6cb5a36c0893a0de7f852efd28a2687fd"
+    "from": "84",
+    "srcSha256": "04aeaf33abe1b0ba226243938f699c0b7e0e6ce0bac4b0ad68a93bfdb3636765",
+    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-85/R84_to_R85.jprecipe",
+    "size": 60845,
+    "sha256": "f9e0ff2eb01f23170e904f745e709df05ffccffd25aac0a9ebdee266406263a0"
    }
   ]
  },
  "notesKo": [
-  "원본 업데이트 V1.5.7 을 반영했습니다(맵 캐릭터 시즌별 표시 · 탐색 중 도망·연막탄 · 아레나 · 소환 상세 · 7단계 스텝업 · 길 상점 아이템 등). 새 소환 상자·픽업 카드 57장을 한글로 그렸고, 글로벌 이벤트 미션·도전 과제 이름 330칸을 바로잡았습니다.",
+  "원본 업데이트 V1.5.7 을 반영했습니다(업데이트 소식 V1.5.0~V1.5.7 한글 · 맵 캐릭터 시즌별 표시 · 탐색 중 도망·연막탄 · 아레나 · 소환 상세 · 7단계 스텝업 · 길 상점 아이템 등). 새 소환 상자·픽업 카드 57장을 한글로 그렸고, 글로벌 이벤트 미션·도전 과제 이름 330칸을 바로잡았습니다.",
   "기존 한글판에 덮어 설치할 수 있고, 처음 실행 뒤 게임을 한 번 완전히 껐다 켜 주세요."
  ]
 }
