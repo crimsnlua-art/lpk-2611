@@ -13,60 +13,67 @@
   "sha256": "9409dfc6b7012135ec8d4fc3f69f7fedf5bc2ed4c2c7af106fe2fa35b21b3021"
  },
  "apk": {
-  "apkRevision": 88,
-  "versionCode": 26111598,
-  "versionName": "11.0.0-ko88",
+  "apkRevision": 89,
+  "versionCode": 26111599,
+  "versionName": "11.0.0-ko89",
   "outSize": 2407055006,
-  "outSha256": "7e032197ec38baf809cbb8d2dac2c6693933e1ff46c9eb98e295a26d1415cd97",
+  "outSha256": "4a0047d5c4e36cf47a3f0a0ee295a7e624eeae89629d0a442ea60f8392529c4a",
   "certSha256": "2e543529afd80801d6d30cf4b1c8b39aa705c90f033a7522b441d86db66138a4",
   "minPatcher": 2,
   "patches": [
    {
     "from": "orig",
     "srcSha256": "9409dfc6b7012135ec8d4fc3f69f7fedf5bc2ed4c2c7af106fe2fa35b21b3021",
-    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-88/orig26120221_to_R88.jprecipe",
-    "size": 977911638,
-    "sha256": "5e84cc1f43e34dc4cbcfabade1fbd24ecaa5849ea94f0a3d83bef0250e9c08ea"
+    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-89/orig26120221_to_R89.jprecipe",
+    "size": 977912048,
+    "sha256": "78ac52ecd1d1e6fcf308f9f655d07e9bcb89b3d0136968491efb3008f85058bc"
+   },
+   {
+    "from": "88",
+    "srcSha256": "7e032197ec38baf809cbb8d2dac2c6693933e1ff46c9eb98e295a26d1415cd97",
+    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-89/R88_to_R89.jprecipe",
+    "size": 475654,
+    "sha256": "35920ddb0e14a394cab4212a7214bd721c6e95c0ef5e3bab352fbc709783cffc"
    },
    {
     "from": "87",
     "srcSha256": "939c56ac451c0b6d832b0cf1f9b294be4c4d4fb55fd1484a2e387ac682804843",
-    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-88/R87_to_R88.jprecipe",
-    "size": 522796,
-    "sha256": "4e7b0f885353c337839b6e8850a3933c734a6ecf57ccea60ea45e2fe85c0fb86"
+    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-89/R87_to_R89.jprecipe",
+    "size": 622466,
+    "sha256": "151d7c4ab819b96cb55a283582e62997ba058ce2b616f925ace232e4034167a5"
    },
    {
     "from": "86",
     "srcSha256": "564d5f7a6a0b104574e5436567bf9962319fa8fa901f458b3e5feed498dbef33",
-    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-88/R86_to_R88.jprecipe",
-    "size": 111104212,
-    "sha256": "453d584a48434c0bd19c4f41b61c2e7ec841a8497d10f0aec6d413a1092ab237"
+    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-89/R86_to_R89.jprecipe",
+    "size": 111196306,
+    "sha256": "fefcd37e5fcb6fa975eeb656790b3f48389b49aba37e47837bc5e0340b78900b"
    },
    {
     "from": "85",
     "srcSha256": "039fcf20f0fd0412ba6efc8028ee73f4e3e41dfca0a93fc21c3aab5294b57c0e",
-    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-88/R85_to_R88.jprecipe",
-    "size": 137212340,
-    "sha256": "cfae31bed96a859915f7ce8b98fad229c4ade122b94077f83d3639245322cb8b"
+    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-89/R85_to_R89.jprecipe",
+    "size": 137156601,
+    "sha256": "e1d1e1312a9ee89f46b24dfd3759139628e72f2e302f60ee6b9e3aa2ee4140bf"
    },
    {
     "from": "84",
     "srcSha256": "04aeaf33abe1b0ba226243938f699c0b7e0e6ce0bac4b0ad68a93bfdb3636765",
-    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-88/R84_to_R88.jprecipe",
-    "size": 137215267,
-    "sha256": "cb541ac8f20589e4d6cfeebf05351f7062609a8bee38ca70cb63e3f60cfb3025"
+    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-89/R84_to_R89.jprecipe",
+    "size": 137149600,
+    "sha256": "b61937dc17bee5dd3e7bb87fa11f03fdc4dad088f5f49bbbbce1551fd063f6ab"
    },
    {
     "from": "83",
     "srcSha256": "c9dbfcf258ae70990d37d09733a1da2ce04eae370545ba81d501e7c170b3811b",
-    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-88/R83_to_R88.jprecipe",
-    "size": 180170956,
-    "sha256": "eac14c9f72d0d6258d6c5134c0f6156a73f37b62a9dabb9c681e70e193479033"
+    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-89/R83_to_R89.jprecipe",
+    "size": 180109157,
+    "sha256": "445447bc8492e04b48f91cba0d1390b3fff7772f27f3638c2ef1e2eab561726e"
    }
   ]
  },
  "notesKo": [
-  "루이즈(GL) 트마·슈트마 이름이 '루이즈 TMR'·'루이즈 STMR'로 나오던 것을 실제 이름(커런덤 블래스터·커런덤 슈트)으로 고쳤습니다(네오 비전 멜파지 슈트마 '마력이 깃든 붕대' 포함). 같은 이름이 여러 가지로 적혀 있던 고유명사 150여 개를 하나로 맞춘 R87, 원본 V1.5.8 을 반영한 R86 의 내용이 모두 들어 있습니다.",
+  "R87·R88 에서 고친 이름(올데리온 등 고유명사 통일, 루이즈 트마 '커런덤 블래스터'·슈트마 '커런덤 슈트')이 기기에 따라 안 들어오던 문제를 고쳤습니다(바뀐 표를 기기가 새로 받도록 표 번호를 올림 · 처음 실행 때 데이터 다운로드가 한 번 나옵니다). 홈 화면 'Explore' 등 원본이 바꾼 화면 문구 10개를 다시 한글로 바꿨습니다(탐험·휘석 변환·편성 등).",
   "기존 한글판에 덮어 설치할 수 있고, 처음 실행 뒤 게임을 한 번 완전히 껐다 켜 주세요."
  ]
 }
