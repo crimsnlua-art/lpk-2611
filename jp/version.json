@@ -13,39 +13,46 @@
   "sha256": "9409dfc6b7012135ec8d4fc3f69f7fedf5bc2ed4c2c7af106fe2fa35b21b3021"
  },
  "apk": {
-  "apkRevision": 85,
-  "versionCode": 26111595,
-  "versionName": "11.0.0-ko85",
-  "outSize": 2390011550,
-  "outSha256": "039fcf20f0fd0412ba6efc8028ee73f4e3e41dfca0a93fc21c3aab5294b57c0e",
+  "apkRevision": 86,
+  "versionCode": 26111596,
+  "versionName": "11.0.0-ko86",
+  "outSize": 2407055006,
+  "outSha256": "564d5f7a6a0b104574e5436567bf9962319fa8fa901f458b3e5feed498dbef33",
   "certSha256": "2e543529afd80801d6d30cf4b1c8b39aa705c90f033a7522b441d86db66138a4",
   "minPatcher": 2,
   "patches": [
    {
     "from": "orig",
     "srcSha256": "9409dfc6b7012135ec8d4fc3f69f7fedf5bc2ed4c2c7af106fe2fa35b21b3021",
-    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-85/orig26120221_to_R85.jprecipe",
-    "size": 959739182,
-    "sha256": "e9a03be8070854b7e0c49220a9b4ce633352e4f7e4457f4b25cf6f86c5961355"
+    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-86/orig26120221_to_R86.jprecipe",
+    "size": 977914514,
+    "sha256": "5c10bbd756f287bd04f016f1eb9e3e269a518f39bc67bbf68712166a52db41ff"
+   },
+   {
+    "from": "85",
+    "srcSha256": "039fcf20f0fd0412ba6efc8028ee73f4e3e41dfca0a93fc21c3aab5294b57c0e",
+    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-86/R85_to_R86.jprecipe",
+    "size": 45124429,
+    "sha256": "2679398f9012b42d3acd749640eb6c9f4ae535299b0e226f5d292470caded3d1"
    },
    {
     "from": "84",
     "srcSha256": "04aeaf33abe1b0ba226243938f699c0b7e0e6ce0bac4b0ad68a93bfdb3636765",
-    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-85/R84_to_R85.jprecipe",
-    "size": 60845,
-    "sha256": "f9e0ff2eb01f23170e904f745e709df05ffccffd25aac0a9ebdee266406263a0"
+    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-86/R84_to_R86.jprecipe",
+    "size": 45125055,
+    "sha256": "462642992131f3afbf9c035468bc6aefe3129b4c9e85dbf3839daf76510aaf7b"
    },
    {
     "from": "83",
     "srcSha256": "c9dbfcf258ae70990d37d09733a1da2ce04eae370545ba81d501e7c170b3811b",
-    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-85/R83_to_R85.jprecipe",
-    "size": 76291015,
-    "sha256": "3cab42ea69fce92e1adbefb72ed4d4ed58b3ee253ba04159c23d5d61889c40e8"
+    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-86/R83_to_R86.jprecipe",
+    "size": 99218225,
+    "sha256": "61cd799dcde69d00f3e6192074efab346e24d88cff61c1c9c3df847c9c60c226"
    }
   ]
  },
  "notesKo": [
-  "원본 업데이트 V1.5.7 을 반영했습니다(업데이트 소식 V1.5.0~V1.5.7 한글 · 맵 캐릭터 시즌별 표시 · 탐색 중 도망·연막탄 · 아레나 · 소환 상세 · 7단계 스텝업 · 길 상점 아이템 등). 새 소환 상자·픽업 카드 57장을 한글로 그렸고, 글로벌 이벤트 미션·도전 과제 이름 330칸을 바로잡았습니다.",
+  "원본 업데이트 V1.5.8 을 반영했습니다(로드 투 글로리 6개 판 · 의지의 격돌 글로벌 보스 35종과 구슬 라피스 충전 · 스토리 이벤트 23개 · 스토리 전투 반복 · 동료 화면 내 유닛 · 전투 배속 x1~x3 · 소환·틈새 출시일 표시 · 조각 상점 환수 광석 등). 새 글 1,200여 줄과 새 웹 페이지(로드 투 글로리 최고 점수·커트라인·플레이 방법, 내 유닛, 모그리 합성·판매)를 한글로 옮겼고, 새 틈새 이름판·소환 카드 40여 장을 한글로 그렸습니다. 업데이트 소식 V1.5.8 도 한글입니다.",
   "기존 한글판에 덮어 설치할 수 있고, 처음 실행 뒤 게임을 한 번 완전히 껐다 켜 주세요."
  ]
 }
