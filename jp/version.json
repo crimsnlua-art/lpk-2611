@@ -13,46 +13,53 @@
   "sha256": "9409dfc6b7012135ec8d4fc3f69f7fedf5bc2ed4c2c7af106fe2fa35b21b3021"
  },
  "apk": {
-  "apkRevision": 86,
-  "versionCode": 26111596,
-  "versionName": "11.0.0-ko86",
+  "apkRevision": 87,
+  "versionCode": 26111597,
+  "versionName": "11.0.0-ko87",
   "outSize": 2407055006,
-  "outSha256": "564d5f7a6a0b104574e5436567bf9962319fa8fa901f458b3e5feed498dbef33",
+  "outSha256": "939c56ac451c0b6d832b0cf1f9b294be4c4d4fb55fd1484a2e387ac682804843",
   "certSha256": "2e543529afd80801d6d30cf4b1c8b39aa705c90f033a7522b441d86db66138a4",
   "minPatcher": 2,
   "patches": [
    {
     "from": "orig",
     "srcSha256": "9409dfc6b7012135ec8d4fc3f69f7fedf5bc2ed4c2c7af106fe2fa35b21b3021",
-    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-86/orig26120221_to_R86.jprecipe",
-    "size": 977914514,
-    "sha256": "5c10bbd756f287bd04f016f1eb9e3e269a518f39bc67bbf68712166a52db41ff"
+    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-87/orig26120221_to_R87.jprecipe",
+    "size": 977914799,
+    "sha256": "838a1727c54e5a7bfb50820eb87c6ce01934796d47202a0f42ac9bda41f86b21"
+   },
+   {
+    "from": "86",
+    "srcSha256": "564d5f7a6a0b104574e5436567bf9962319fa8fa901f458b3e5feed498dbef33",
+    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-87/R86_to_R87.jprecipe",
+    "size": 111091174,
+    "sha256": "4b49df9c7d921a9a377d08d8bd33eb38c9e6a4933696c84a25baba778ed600c3"
    },
    {
     "from": "85",
     "srcSha256": "039fcf20f0fd0412ba6efc8028ee73f4e3e41dfca0a93fc21c3aab5294b57c0e",
-    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-86/R85_to_R86.jprecipe",
-    "size": 45124429,
-    "sha256": "2679398f9012b42d3acd749640eb6c9f4ae535299b0e226f5d292470caded3d1"
+    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-87/R85_to_R87.jprecipe",
+    "size": 137206818,
+    "sha256": "bec09d7e6be5823c5a0416e72fdf5a558b62b01a4aa722731acc8671661b1b4f"
    },
    {
     "from": "84",
     "srcSha256": "04aeaf33abe1b0ba226243938f699c0b7e0e6ce0bac4b0ad68a93bfdb3636765",
-    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-86/R84_to_R86.jprecipe",
-    "size": 45125055,
-    "sha256": "462642992131f3afbf9c035468bc6aefe3129b4c9e85dbf3839daf76510aaf7b"
+    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-87/R84_to_R87.jprecipe",
+    "size": 137204816,
+    "sha256": "00f25c7442afc6e05846150c6a9e85fcfdb414517f588edfe927b5919ba5b9a6"
    },
    {
     "from": "83",
     "srcSha256": "c9dbfcf258ae70990d37d09733a1da2ce04eae370545ba81d501e7c170b3811b",
-    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-86/R83_to_R86.jprecipe",
-    "size": 99218225,
-    "sha256": "61cd799dcde69d00f3e6192074efab346e24d88cff61c1c9c3df847c9c60c226"
+    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-87/R83_to_R87.jprecipe",
+    "size": 180161609,
+    "sha256": "16dad3fa368a59802e0538d3dbccf516a0561fea7994069c9623c6922cfb843b"
    }
   ]
  },
  "notesKo": [
-  "원본 업데이트 V1.5.8 을 반영했습니다(로드 투 글로리 6개 판 · 의지의 격돌 글로벌 보스 35종과 구슬 라피스 충전 · 스토리 이벤트 23개 · 스토리 전투 반복 · 동료 화면 내 유닛 · 전투 배속 x1~x3 · 소환·틈새 출시일 표시 · 조각 상점 환수 광석 등). 새 글 1,200여 줄과 새 웹 페이지(로드 투 글로리 최고 점수·커트라인·플레이 방법, 내 유닛, 모그리 합성·판매)를 한글로 옮겼고, 새 틈새 이름판·소환 카드 40여 장을 한글로 그렸습니다. 업데이트 소식 V1.5.8 도 한글입니다.",
+  "같은 이름이 여러 가지로 적혀 있던 고유명사 150여 개를 하나로 맞췄습니다(예: 오더리온·오르데리온 → 올데리온, 알티미시아 → 얼티미시아, 주데카 → 쥬데카, 인빈서블 → 인빈시블). 표 860칸과 이야기 대사 전체에 적용했습니다. 그 밖의 내용은 R86(원본 V1.5.8 반영)과 같습니다.",
   "기존 한글판에 덮어 설치할 수 있고, 처음 실행 뒤 게임을 한 번 완전히 껐다 켜 주세요."
  ]
 }
