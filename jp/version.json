@@ -8,86 +8,93 @@
  },
  "original": {
   "package": "com.square_enix.ffbejpn",
-  "versionCode": 26121012,
-  "size": 1830985786,
-  "sha256": "c43276740206996a916194fba1fe91b9fb2ed3400751ef3dd46a2f4dd92a3201"
+  "versionCode": 26121622,
+  "size": 1918310793,
+  "sha256": "f02a3377ecb80eb4790d2b122585b22dae3656471d3d541ca5197918582cd07d"
  },
  "apk": {
-  "apkRevision": 91,
-  "versionCode": 26111601,
-  "versionName": "11.0.0-ko91",
-  "outSize": 2405257312,
-  "outSha256": "51c17f3c1470b67da7e8b6b46c5cb51072359fbb5485e00757853c0fc02347c5",
+  "apkRevision": 92,
+  "versionCode": 26111602,
+  "versionName": "11.0.0-ko92",
+  "outSize": 2459543983,
+  "outSha256": "26a1735d1d100e2ed0a135184ca7329e57babde7c663b70196101db040544ce3",
   "certSha256": "2e543529afd80801d6d30cf4b1c8b39aa705c90f033a7522b441d86db66138a4",
   "minPatcher": 2,
   "patches": [
    {
     "from": "orig",
-    "srcSha256": "c43276740206996a916194fba1fe91b9fb2ed3400751ef3dd46a2f4dd92a3201",
-    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-91/orig26121012_to_R91.jprecipe",
-    "size": 917937056,
-    "sha256": "81532844bcdfc53b2c9bc0ae9d6acf95e975e335aa0cce313b468d5087233cd0"
+    "srcSha256": "f02a3377ecb80eb4790d2b122585b22dae3656471d3d541ca5197918582cd07d",
+    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-92/orig26121622_to_R92.jprecipe",
+    "size": 947070294,
+    "sha256": "0126b9305094b7bc3f8454f468dca6f9386abb58f87a45f83a97be244fed3ec5"
+   },
+   {
+    "from": "91",
+    "srcSha256": "51c17f3c1470b67da7e8b6b46c5cb51072359fbb5485e00757853c0fc02347c5",
+    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-92/R91_to_R92.jprecipe",
+    "size": 121556543,
+    "sha256": "6ca52acdaf72d8b5b83b0c131b2f82ee4f4d70405d9b8a361c095dc8469927f2"
    },
    {
     "from": "90",
     "srcSha256": "08b5e05dfe7ff4423d81695e40267976a1da75700529f1d39ee4bba98f4095b0",
-    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-91/R90_to_R91.jprecipe",
-    "size": 21806820,
-    "sha256": "de94e2c6f6c605dd08b2bdba2de16ef745cb031e7d4948a4e4cb3d572267ef6c"
+    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-92/R90_to_R92.jprecipe",
+    "size": 142518281,
+    "sha256": "37fc9d8067f0d29d9f4c4000e50fce253e9ead215057272a2af8efb8866d85fb"
    },
    {
     "from": "89",
     "srcSha256": "4a0047d5c4e36cf47a3f0a0ee295a7e624eeae89629d0a442ea60f8392529c4a",
-    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-91/R89_to_R91.jprecipe",
-    "size": 43473688,
-    "sha256": "27c292836ee9dcad322e3f7ebdd170fb875e0133b6f3e4899397c90768502d06"
+    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-92/R89_to_R92.jprecipe",
+    "size": 161953914,
+    "sha256": "2fdb9d912bff6572742759fa4a570faa2da4654341e09ef5d8a4deeeefae106c"
    },
    {
     "from": "88",
     "srcSha256": "7e032197ec38baf809cbb8d2dac2c6693933e1ff46c9eb98e295a26d1415cd97",
-    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-91/R88_to_R91.jprecipe",
-    "size": 43478950,
-    "sha256": "3c38c2d08c1b17c3268da180d11732dd14266af345b26b63acc9b71740f9f1f9"
+    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-92/R88_to_R92.jprecipe",
+    "size": 161957431,
+    "sha256": "fc2b1ebe4a6d8589734542c17bb5f9258fc0102863f5dcda72fc87768057e61e"
    },
    {
     "from": "87",
     "srcSha256": "939c56ac451c0b6d832b0cf1f9b294be4c4d4fb55fd1484a2e387ac682804843",
-    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-91/R87_to_R91.jprecipe",
-    "size": 43628456,
-    "sha256": "b8ae836445fc6d2a4478703a69704dc5a1c4b6a79e77523bba00ac991ec513a6"
+    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-92/R87_to_R92.jprecipe",
+    "size": 162107842,
+    "sha256": "0618e53621f5cf9be78310915abc3091cf5914e7ffa1b2a3d71814f51ebf4726"
    },
    {
     "from": "86",
     "srcSha256": "564d5f7a6a0b104574e5436567bf9962319fa8fa901f458b3e5feed498dbef33",
-    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-91/R86_to_R91.jprecipe",
-    "size": 133209006,
-    "sha256": "148a43119d867f338e8c1ca2d63d7679e7c78f9102836a11aeb58ccf8a6247c0"
+    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-92/R86_to_R92.jprecipe",
+    "size": 250727853,
+    "sha256": "af841abc4301ab5b3c7f3265703de5c652c788f55ae4b594e3de435b2fc8d3b0"
    },
    {
     "from": "85",
     "srcSha256": "039fcf20f0fd0412ba6efc8028ee73f4e3e41dfca0a93fc21c3aab5294b57c0e",
-    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-91/R85_to_R91.jprecipe",
-    "size": 152992974,
-    "sha256": "5e0d666ed5f373fc54e25ba3fe40519c3dc93e6cfbdcd9125685082a354785fd"
+    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-92/R85_to_R92.jprecipe",
+    "size": 256841894,
+    "sha256": "d536978ac80d2f94523cf066fd0a8ea4cffec3d5c5a7362c4e50f9e9fed6236c"
    },
    {
     "from": "84",
     "srcSha256": "04aeaf33abe1b0ba226243938f699c0b7e0e6ce0bac4b0ad68a93bfdb3636765",
-    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-91/R84_to_R91.jprecipe",
-    "size": 152991788,
-    "sha256": "f804aa4186a45c7633d3d8c1d577c9f9e448b04d4ec400d06f029f7a93468150"
+    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-92/R84_to_R92.jprecipe",
+    "size": 256842362,
+    "sha256": "23eb2b55defba19cf0fcfe10c8842c4d10c503f1d8fb56bd6865e4846e12bde1"
    },
    {
     "from": "83",
     "srcSha256": "c9dbfcf258ae70990d37d09733a1da2ce04eae370545ba81d501e7c170b3811b",
-    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-91/R83_to_R91.jprecipe",
-    "size": 175897403,
-    "sha256": "03ee927329133b677b20bee65469608471771a431ed87fa5af32f99ea7ab7c8a"
+    "url": "https://github.com/crimsnlua-art/lpk-2611/releases/download/apk-92/R83_to_R92.jprecipe",
+    "size": 279763993,
+    "sha256": "a9d325a2b05456c7c4ce689ce1d341c19f837361443215efefe2b1a415d79822"
    }
   ]
  },
  "notesKo": [
-  "동행자 화면 오른쪽 위 '내 유닛'으로 유닛을 고르면 '통신 오류'가 나서 게임을 다시 켜야 하던 문제를 고쳤습니다(고르면 바로 출발 준비 화면으로 넘어갑니다). 내 유닛 버튼과 목록 이름(Your unit)을 한글로 바꿨습니다. 지명 '고로노아'를 옛 한국 서비스 표기 '골로노아'로 통일했습니다(처음 실행 때 데이터 다운로드가 한 번 나옵니다).",
-  "기존 한글판에 덮어 설치할 수 있고(저장 유지), 처음 실행 뒤 게임을 한 번 완전히 껐다 켜 주세요."
+  "원본 V1.7.0(V1.7.0.2까지)을 반영했습니다. 새로 생긴 영어 소환 배너 그림 950장과 차원의 틈새 배너에 한글 제목 띠를 붙였고, 새 픽업 카드 22장을 한글로 그렸습니다. 새 이벤트 '깨지지 않는 계란'과 강화 설명 등 새 글 260줄, 온라인 저장·트루 히스토리컬 시계·모그 상점 '선택'·채집 설정 화면을 한글로 옮겼습니다. 업데이트 소식 V1.6.1~V1.7.0.2도 한글로 볼 수 있습니다.",
+  "기존 한글판에 덮어 설치할 수 있고(저장 유지), 처음 실행 때 데이터 다운로드가 나오면 끝까지 받은 뒤 게임을 한 번 완전히 껐다 켜 주세요."
  ]
 }
